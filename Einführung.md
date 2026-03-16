@@ -26,9 +26,9 @@ Zusätzlich gibt einen `Superuser` dieser sollte immer existieren unter dem Name
 - Zurücksetzen von Passwörtern 
 - Löschen von Administratoren
 - **Hinweise:**
-   - Es gibt im System immer nur einen Administrator
+   - Es gibt im System immer nur einen Superuser
    - Dieser sollte nur für Zwecke der Benutzerverwaltung verwendet werden
-   - Wird niemals zur Bestellung verwendet
+   - Wird niemals zur Bestellung oder bei der Essensplanung verwendet
 
 
  
