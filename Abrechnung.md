@@ -7,6 +7,7 @@ Abrechnungen werden von der Website immer automatisch mit erstellt.
 Die Abrechnungen und Bestellungen können in zwei Formaten exportiert werden.
 1. Als einfache Text-Datei (diese lässt sich überall lesen und öffnen)
 2. Als CSV-Datei (diese kann mit Excel/Calc geöffnet und gelesen werden und ist für Verwendung damit gedacht)
+3. Als PDF-Datei (diese dient der allgemeinen Übersicht und kann auf jedem Gerät und überall gelesen werden)
 
 Bei Klicken auf den grünen/grauen Button werden automatisch diese Dateien heruntergeladen.
 
