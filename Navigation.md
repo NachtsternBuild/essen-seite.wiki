@@ -1,0 +1,1 @@
+Die Navigation der Seite ist in drei Tabs für normale Nutzer und vier Tabs für Administratoren unterteilt
