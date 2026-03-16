@@ -11,6 +11,10 @@ Die Nutzer sind Unterteilt in zwei Gruppen:
 
 Zusätzlich gibt einen `Superuser` dieser sollte immer existieren unter dem Namen `root` 
 
+#### Hinweis
+Administratoren sollte es nur so viele geben, wie Leute sich um die Abrechnung und Planung tatsächlich kümmern
+Andere Nutzer die nur bestellen dürfen diese Rechte **nicht** haben
+
 #### Normale Nutzer 
 - Ihre eigenen Bestellungen hinzufügen/ändern/entfernen für die Einzelnen Tage und Wochen
 
