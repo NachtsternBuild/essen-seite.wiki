@@ -3,6 +3,10 @@ Dies ist ein kleines, aber feines Projekt, das mein Problem mit der Unübersicht
 ### Struktur:
 - [Status der Website](https://github.com/NachtsternBuild/essen-seite/wiki/Status-der-Website)
 - [Navigation der Website](https://github.com/NachtsternBuild/essen-seite/wiki/Navigation)
+- [Login](https://github.com/NachtsternBuild/essen-seite/wiki/Login)
+- [Essensplanung](https://github.com/NachtsternBuild/essen-seite/wiki/Essensplanung)
+- [Abrechnung](https://github.com/NachtsternBuild/essen-seite/wiki/Abrechnung)
+- [Nutzerverwaltung](https://github.com/NachtsternBuild/essen-seite/wiki/Nutzerverwaltung)
 
 ### Nutzungskonzept
 Die Nutzer sind Unterteilt in zwei Gruppen:
