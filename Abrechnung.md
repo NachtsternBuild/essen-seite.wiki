@@ -1,6 +1,6 @@
 Abrechnungen werden von der Website immer automatisch mit erstellt.
 
-![Abrechnung](https://github.com/NachtsternBuild/essen-seite/blob/main/doc/assets/menu_list_orders_user.png)
+![Abrechnung](https://github.com/NachtsternBuild/essen-seite/blob/main/doc/assets/bill.png)
 
 ### Export
 
