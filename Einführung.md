@@ -1,4 +1,34 @@
 Dies ist ein kleines, aber feines Projekt, das mein Problem mit der Unübersichtlichkeit und Komplexität meines aktuellen Ernährungsplans lösen soll. Es ist lediglich ein Experiment mit TypeScript, Vite und React. Dazu kommt Pocketbase, das als Datenbank für das Ganze dienen wird.
 
 ### Struktur:
-- 
+- [Status der Website](https://github.com/NachtsternBuild/essen-seite/wiki/Status-der-Website)
+- [Navigation der Website](https://github.com/NachtsternBuild/essen-seite/wiki/Navigation)
+
+### Nutzungskonzept
+Die Nutzer sind Unterteilt in zwei Gruppen:
+1. Aministratoren
+2. Normale Nutzer
+
+Zusätzlich gibt einen `Superuser` dieser sollte immer existieren unter dem Namen `root` 
+
+#### Normale Nutzer 
+- Ihre eigenen Bestellungen hinzufügen/ändern/entfernen für die Einzelnen Tage und Wochen
+
+#### Administratoren
+- Alle Rechte wie die Normalen Nutzer 
+- Hinzufügen und Entfernen von Essen
+- Löschen von Bestellungen anderer Nutzer
+- Benutzerverwaltung d.h. neue Nutzer anlegen oder Löschen zusätzlich auch Administratoren anzulegen
+- Wochenplanung zu beenden d.h. die nächste Woche kann geplant werden
+
+#### Superuser
+- Alle Rechte wie Administratoren
+- Zurücksetzen von Passwörtern 
+- Löschen von Administratoren
+- **Hinweise:**
+   - Es gibt im System immer nur einen Administrator
+   - Dieser sollte nur für Zwecke der Benutzerverwaltung verwendet werden
+   - Wird niemals zur Bestellung verwendet
+
+
+ 
