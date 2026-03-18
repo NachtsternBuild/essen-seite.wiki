@@ -32,7 +32,9 @@ Andere Nutzer die nur bestellen dürfen diese Rechte **nicht** haben
 #### Superuser
 - Alle Rechte wie Administratoren
 - Zurücksetzen von Passwörtern 
+- Ändern der Berechtigungen von Nutzern (d.h. Nutzer zu Administrator/Administrator zu Nutzer)
 - Löschen von Administratoren
+- Einleitung von Wartungsarbeiten
 - **Hinweise:**
    - Es gibt im System immer nur einen Superuser
    - Dieser sollte nur für Zwecke der Benutzerverwaltung verwendet werden

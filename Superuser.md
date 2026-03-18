@@ -41,7 +41,12 @@ Es sollte ungefähr so aussehen:
 ## Superuser Aufgaben
 
 1. Initiale Erstellung von Nutzern usw.
-2. Verwaltung von Nutzern, d.h. Löschen von Nutzern, das Zurücksetzen des Passwortes und das Anlegen von Nutzern
+2. Verwaltung von Nutzern, d.h.
+	- Löschen von Nutzern 
+	- das Zurücksetzen des Passwortes
+	- Ändern von Zusatzinformationen
+	- Ändern von Nutzerberechtigungen
+	- das Anlegen von Nutzern
 3. Einleitung und Steuerung der Information zu Wartungsarbeiten
 
 **Hinweis:** Der Superuser hat die Rechte die jeder Administrator auch besitzt. Das Erstellen oder Löschen von Essen, Nutzerbestellungen, ebenso das Beenden der Wochenplanung sollte niemals durch den Superuser passieren.
@@ -51,11 +56,29 @@ Es sollte ungefähr so aussehen:
 
 ![Superuser Interface](https://github.com/NachtsternBuild/essen-seite/blob/main/doc/assets/superuser_managment.png)
 
-Im Superuser Interface befindet sich zusätzlich die Wartungssystemsteuerung und das zurück setzen von Passwörtern.
+Im Superuser Interface befindet sich zusätzlich:
+- die Wartungssystemsteuerung
+- das Zurücksetzen von Passwörtern
+- das Ändern der Zusatzinformationen
+- das Ändern von Nutzerrechten
 
 #### Passwörter zurücksetzen
- Suchen Sie den gewünschten Nutzer in der Liste und klicken Sie auf `Token Reset`
+Suchen Sie den gewünschten Nutzer in der Liste und klicken Sie auf `Token Reset`
 Danach erscheint ein Fenster wo Sie das neue Passwort eingeben können.
+
+#### Zusatzinformationen ändern
+Suchen Sie den gewünschten Nutzer und dessen Zusatzinformationen und klicken Sie hinter der Information in auf das blau eingerahmte `Ändern`.
+
+#### Nutzerberechtigungen ändern
+Der Superuser ist dazu berechtigt die Berechtigungen von anderen Nutzern zu ändern.
+- Er kann keine anderen Nutzer zu Superusern machen
+- Er kann Administratoren zu normalen Nutzern machen
+- Er kann normale Nutzer zu Administratoren machen
+
+Dies macht der Superuser indem er die Checkbox bei den gewüschten Nutzern an oder abwählt. 
+- Angewählt bedeutet Administrator
+- Abgewählt bedeutet normaler Nutzer
+
 
 #### Wartungarbeiten
 
